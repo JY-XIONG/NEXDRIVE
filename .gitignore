@@ -1,0 +1,55 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+backend/data/logs/
+
+# Runtime databases
+*.db
+*.sqlite
+*.sqlite3
+backend/data/*.db
+backend/data/*.sqlite*
+
+# Runtime vector stores and generated indexes
+backend/data/chroma_db/*
+!backend/data/chroma_db/.gitkeep
+chroma_db/
+chroma/
+*.bin
+backend/data/document_hashes.json
+
+# Generated archives
+NEXDRIVE_FINAL.zip
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local delivery notes (not part of the public repository)
+AGENTS.md
+FINAL_*.md
+IMPLEMENTATION_PLAN.md
